@@ -1,0 +1,829 @@
+* {
+  margin: 0;
+  padding: 0;
+
+}
+
+/* navigation bear code start*/
+
+#navigation {
+  background-image: linear-gradient(dodgerblue, rgb(2, 66, 129));
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+
+}
+
+#navigation>ul {
+  display: flex;
+  margin-right: 50px;
+}
+
+
+#navigation>ul>li {
+  list-style: none;
+  margin: 0px 5px;
+  padding: 15px 0px;
+  margin-left: -5px;
+
+
+
+}
+
+#navigation>ul>li>a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  border-right: 1px solid white;
+  padding: 16px 20px;
+  transition: 0.5s;
+
+}
+
+#navigation>ul>li:first-child>a {
+  border-left: 1px solid white;
+  padding-left: 10px;
+}
+
+
+#navigation>ul>li:hover>a {
+  background-color: rgba(26, 53, 80, 0.384);
+
+}
+
+
+.logo>h2 {
+  color: white;
+  margin-left: 50px;
+
+}
+
+.fristletter {
+  color: yellow;
+  font-size: 35px;
+}
+
+/*dropdown menu code start */
+
+.dropdownMenu {
+  opacity: 0;
+  visibility: hidden;
+  background-color: rgb(4, 216, 216);
+  text-align: center;
+  margin-top: 15px;
+  width: 160px;
+  position: absolute;
+  transition: 0.5s;
+  transform: scaleY(0);
+  transform-origin: top;
+  box-shadow: 10px 10px 8px black;
+
+}
+
+.dropdownMenu>li {
+  list-style: none;
+  padding: 10px 0px;
+  border-bottom: 1px solid white;
+
+
+
+}
+
+.dropdownMenu>li:hover {
+  background-color: blue;
+}
+
+.dropdownMenu>li:first-child {
+  border-top: 1px solid white;
+
+}
+
+.dropdownMenu>li>a {
+  text-decoration: none;
+  color: black;
+}
+
+#navigation ul>li:hover>.dropdownMenu {
+  opacity: 1;
+  visibility: visible;
+  transform: scaleY(1);
+}
+
+/*hero area code start hare*/
+#main-header {
+  text-align: center;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.24), rgba(0, 0, 0, 0.493)), url("image/360_F_2054434395_iLgXT6FP6IC9OhdyA7ZydwZtbPNqQ9MQ.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 90vh;
+
+}
+
+.header-container {
+  padding: 100px;
+
+}
+
+.header-container>h1 {
+  background-color: rgba(30, 143, 255, 0.363);
+  color: white;
+  font-size: 40px;
+  margin: 20px auto;
+  width: 500px;
+  padding: 15px 20px;
+  border-radius: 60px;
+}
+
+.header-container>button {
+  font-size: 22px;
+  padding: 15px 25px;
+  margin-top: 20px;
+  background-color: rgba(5, 26, 143, 0.603);
+  color: white;
+  border-radius: 20px 10px 20px 10px;
+  border: 2px solid rgb(212, 194, 194);
+  cursor: pointer;
+  transition: 1s;
+
+}
+
+.header-container>button:hover {
+  background-color: rgba(0, 0, 255, 0.116);
+}
+
+.header-container>h4 {
+  font-size: 25px;
+  color: rgba(0, 0, 0, 0.932);
+}
+
+.header-container>h5 {
+  font-size: 25px;
+  color: rgba(0, 0, 0, 0.932);
+}
+
+.socilaIcon>a {
+  color: white;
+  text-decoration: none;
+  font-size: 30px;
+  background-color: green;
+  padding: 5px;
+  border: 2px solid white;
+
+
+}
+
+/*first section code start*/
+
+
+#first-container {
+  width: 1000px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  padding: 100px 0;
+
+}
+
+
+
+.laren-box {
+
+  padding: 30px 10px;
+  width: 300px;
+  text-align: center;
+  transition: 0.5s;
+}
+
+.laren-box:hover {
+  box-shadow: 3px 4px 20px gray;
+}
+
+
+.laren-box>h2 {
+  margin: 15px 0;
+}
+
+
+
+.box-Icon {
+  font-size: 50px;
+}
+
+/* second section code start  */
+.smartArea-title {
+  width: 250px;
+  margin: auto;
+  position: relative;
+}
+
+.smartArea-title h2 {
+  font-size: 25px;
+  text-align: center;
+
+
+}
+
+.smartArea-title>h2::after {
+  content: '';
+  top: 29px;
+  left: 76px;
+  position: absolute;
+  width: 98px;
+  height: 5px;
+  background-color: brown;
+}
+
+.smartArea {
+
+  width: 1000px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+
+}
+
+.smartArea-text {
+  width: 500px;
+  padding: 50px 0;
+}
+
+.smartArea-text>h4 {
+  margin: 20px 0;
+  color: brown;
+}
+
+.smartArea-text>h3 {
+  margin: 20px 0;
+}
+
+.smartArea-text>p {
+  margin: 20px 0;
+}
+
+.smartArea-text>a {
+  border-radius: 5px;
+  text-decoration: none;
+  margin: 10px 0;
+  background-color: brown;
+  border: 1px solid rgb(226, 241, 7);
+  padding: 10px 35px;
+  color: white;
+  font-size: 20px;
+  transition: 2s;
+
+}
+
+.smartArea-text>a:hover {
+  background-color: blue;
+  color: red;
+}
+
+/*******************************
+ Third section code start heare
+ ****************************  */
+.thirdSection {
+  background-color: rgba(241, 230, 208, 0.863);
+  padding-bottom: 50px;
+}
+
+.serviceArea {
+  width: 1000px;
+  margin: auto;
+
+}
+
+.serviceArea-title {
+  text-align: center;
+  padding: 48px 0;
+
+
+}
+
+.serviceArea-title>h2 {
+  font-size: 30px;
+}
+
+.serviceArea-box-parent {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+
+}
+
+.serviceArea-box {
+  background-color: lightblue;
+  text-align: center;
+  padding: 20px 0px;
+  transition: 2s;
+  border: 1px solid white;
+  border-radius: 5px;
+
+}
+
+.serviceArea-box:hover {
+  background-color: aqua;
+}
+
+.serviceArea-box>div {
+  font-size: 30px;
+  color: brown;
+
+}
+
+.serviceArea-box>h3 {
+  margin: 15px 0;
+}
+
+/*********************************
+four section code start here 
+******************************* */
+
+.fourSection {
+  background-color: rgb(218, 215, 200);
+
+}
+
+.courseArea-full {
+  width: 1000px;
+  margin: auto;
+  padding-bottom: 50px;
+
+}
+
+.courseArea {
+  display: flex;
+  justify-content: space-between;
+
+}
+
+
+
+.courseArea-title {
+  text-align: center;
+  padding: 15px 0 25px 0;
+
+}
+
+.courseArea-title>h2 {
+  font-size: 40px;
+
+}
+
+
+.courseArea-box {
+  width: 310px;
+  height: 550px;
+  text-align: center;
+  box-shadow: 5px 5px 10px gray;
+
+
+}
+
+.courseArea-image>img {
+  width: 310px;
+  height: 300px;
+}
+
+
+.courseArea-box>h3 {
+  padding: 10px 0;
+}
+
+.courseArea-parice {
+  border-top: 1px dotted gray;
+  border-bottom: 1px dotted gray;
+  margin: 10px 20px;
+
+}
+
+.courseArea-parice-amount {
+  font-size: 30px;
+
+}
+
+.courseArea-parice-time {
+  color: grey;
+}
+
+.courseArea-box>button {
+  background-color: brown;
+  color: white;
+  padding: 5px 15px;
+  margin: 10px 0;
+  transition: 2s;
+}
+
+.courseArea-box>button:hover {
+  background-color: blue;
+  color: aliceblue;
+}
+
+.courseArea-box>a {
+  text-decoration: none;
+}
+
+/*************************************
+ Five section Area code Start here
+ ********************************  */
+
+.fiveSection {
+  background-color: bisque;
+}
+
+.ratingArea {
+  width: 1000px;
+  margin: auto;
+  padding-bottom: 100px;
+
+}
+
+.ratingArea-title {
+  text-align: center;
+  padding: 50px 0;
+
+}
+
+.ratingArea-title>h3 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.ratingArea-title>h4 {
+  color: gray;
+  letter-spacing: 0.3em;
+}
+
+.ratingArea-allbox {
+  display: flex;
+  justify-content: space-between;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+
+}
+
+.ratingArea-box {
+  display: flex;
+  width: 400px;
+  align-items: center;
+  background-color: white;
+  padding: 20px;
+
+}
+
+.ratingArea-box-img {
+  width: 200px;
+  border-radius: 50%;
+  margin-right: 20px;
+
+}
+
+.ratingArea-box-img>img {
+  max-width: 100%;
+  border-radius: 50%;
+  border: 1px solid red;
+
+}
+
+
+.ratingArea-box-name {
+
+  font-size: 20px;
+  margin-bottom: 10px;
+  display: inline-block;
+}
+
+.ratingArea-box-name-title {
+  color: gray
+}
+
+.ratingArea-box-icon {
+  margin-top: 20px;
+  color: rgb(238, 176, 6);
+}
+
+/*******************************
+ six Section code start here 
+ ****************************** */
+
+#sixSection {
+  background-image: url(image/parallax.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  padding: 80px 0;
+
+}
+
+.parallalFul-box {
+  width: 1000px;
+  margin: auto;
+  text-align: center;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+}
+
+.parallal-box {
+  padding: 20px;
+
+}
+
+.parallal-box-icon {
+  font-size: 25px;
+
+}
+
+.parallal-box>h3 {
+  margin: 15px 0;
+  font-size: 30px;
+}
+
+/* *********************************
+Seven section code start here 
+************************************ */
+
+#sevenSection {
+  background-color: rgb(235, 223, 223);
+}
+
+.blogeSection {
+  width: 1000px;
+  margin: auto;
+  padding: 50px 0;
+
+
+}
+
+.blogeSection-allbox {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+
+}
+
+.blogeSection-title {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.blogeSection-title>h2 {
+  font-size: 30px;
+
+}
+
+.blogeSection-title>h4 {
+  color: gray;
+  letter-spacing: 0.2em;
+
+}
+
+
+
+.blogeSection-box {
+
+  text-align: center;
+
+}
+
+.blogeSection-box-image {
+  position: relative;
+  overflow: hidden;
+
+}
+
+
+.blogeSection-image {
+  max-width: 100%;
+  height: 250px;
+  transition: 2s;
+}
+
+.blogeSection-box-icon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  color: white;
+  font-size: 22px;
+  opacity: 0;
+  transition: 2s;
+
+}
+
+.blogeIcon {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.blogeSection-box-image:hover .blogeSection-box-icon {
+  opacity: 1;
+  background-color: rgba(0, 0, 0, 0.623);
+}
+
+.blogeSection-box:hover .blogeSection-image {
+  transform: scale(1.6);
+
+}
+
+.blogeSection-box>p {
+  color: gray;
+}
+
+/*********************************
+ Eight section code start here
+  **************************** */
+
+#eightSection {
+  background-color: rgb(234, 241, 241);
+}
+
+.contactSection {
+  width: 1000px;
+  margin: auto;
+  padding: 50px 0;
+}
+
+.contactSection-form {
+  display: flex;
+}
+
+.fullform {
+  width: 600px;
+}
+
+
+.nameEmail-parent {
+  display: flex;
+}
+
+.nameEmail-parent input {
+  margin: 20px 20px 10px 15px;
+  padding: 10px 30px;
+  border: none;
+
+}
+
+.nameEnail-parent>h3 {
+  margin: 40px 20px 10px 20px;
+}
+
+.formSubject {
+  width: 85%;
+  height: 30px;
+  margin: 20px 20px 10px 15px;
+  padding: 10px 30px;
+  border: none;
+}
+
+.formMassege {
+  width: 85%;
+  height: 100px;
+  margin: 20px 20px 10px 15px;
+  border: none;
+}
+
+.submitButton {
+  border-radius: 5px;
+  margin: 10px 20px 10px 0;
+  padding: 10px 20px;
+  background-color: blue;
+  color: white;
+  transition: 3s;
+  border: 1px solid white;
+  box-shadow: 5px 5px 10px gray;
+
+}
+
+.submitButton:hover {
+  background-color: brown;
+  color: red;
+
+}
+
+.formIcon-all {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 50px;
+
+
+}
+
+.formIcon-box {
+
+  text-align: center;
+
+
+}
+
+.formIcon-mul {
+  background-color: blue;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  color: white;
+  margin: auto;
+  place-content: center;
+  margin-bottom: 20px;
+
+}
+
+.formIcon-name {
+  font-weight: bold;
+}
+
+/* *******************************
+footer section code start heare 
+********************************/
+#footerSection {
+  background-color: rgb(66, 86, 189);
+  color: gray;
+}
+
+.footerMain {
+  width: 1000px;
+  margin: auto;
+  padding: 50px 0;
+}
+
+.footerSectionAll-box {
+  display: flex;
+  justify-content: space-between;
+}
+
+.footerSection-box {
+  width: 220px;
+  overflow: hidden;
+
+
+
+}
+
+.footerSection-box>h3 {
+  color: white;
+  margin: 20px 0;
+}
+
+.footerSection-Icon {
+  color: white;
+}
+
+.footerSection-box-p1 {
+  margin-bottom: 15px;
+}
+
+.footerSection-box-p3 {
+  margin: 10px 0;
+}
+
+.footerSectionAll-box .footerSection-box:nth-child(2) p {
+  margin: 10px 0;
+}
+
+.footerSectionAll-box .footerSection-box:nth-child(3) p {
+  margin: 10px 0;
+}
+
+.footerSectionAll-box .footerSection-box:nth-child(4) p {
+  margin: 15px 0;
+}
+
+.foorerSection-link {
+  text-decoration: none;
+  color: brown;
+}
+
+hr {
+  margin-top: 40px;
+}
+
+.footerManu-div ul {
+  display: flex;
+  justify-content: center;
+}
+
+.footerManu-div ul li {
+  list-style-type: none;
+  margin: 20px;
+}
+
+.footerManu-div ul li a {
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.footerManu-div p {
+  text-align: center;
+}
+
+.footerManu-div-copy {
+  color: brown;
+}
